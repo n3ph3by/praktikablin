@@ -1,0 +1,36 @@
+# --- Gradle ---
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- Android Studio / IntelliJ IDEA ---
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# --- Локальные настройки (путь к SDK у каждого свой) ---
+local.properties
+
+# --- Ключи подписи и секреты: в репозиторий НЕ попадают ---
+*.jks
+*.keystore
+keystore.properties
+
+# --- Сборки и журналы ---
+*.apk
+*.aab
+*.log
+*.hprof
+
+# --- Файлы хранилища паролей (если появятся при отладке) ---
+*.pmv
+*.pmv.tmp
+
+# --- Временные файлы ОС и офисных программ ---
+.DS_Store
+Thumbs.db
+~$*
