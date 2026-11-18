@@ -1,0 +1,22 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "PasswordManager"
+
+// Исходный код лежит в каталоге src/ (единая структура проекта практики)
+include ':core', ':app'
+project(':core').projectDir = file('src/core')
+project(':app').projectDir = file('src/app')
