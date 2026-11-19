@@ -17,3 +17,12 @@ tasks.withType(JavaCompile).configureEach {
 dependencies {
     testImplementation 'junit:junit:4.13.2'
 }
+
+// Ручная проверка ядра из консоли (день 3): gradlew :core:manualCheck
+tasks.register('manualCheck', JavaExec) {
+    group = 'verification'
+    description = 'Консольная проверка основных сценариев бизнес-логики'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'ru.pm01.passwordmanager.core.demo.ConsoleCheck'
+    jvmArgs '-Dfile.encoding=UTF-8', '-Dstdout.encoding=UTF-8'
+}
