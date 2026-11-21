@@ -18,6 +18,13 @@ dependencies {
     testImplementation 'junit:junit:4.13.2'
 }
 
+test {
+    testLogging {
+        events 'passed', 'failed', 'skipped'
+        exceptionFormat 'full'
+    }
+}
+
 // Ручная проверка ядра из консоли (день 3): gradlew :core:manualCheck
 tasks.register('manualCheck', JavaExec) {
     group = 'verification'
