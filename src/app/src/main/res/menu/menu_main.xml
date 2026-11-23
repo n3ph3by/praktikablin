@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_generator"
+        android:icon="@drawable/ic_key"
+        android:title="@string/action_generator"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_lock"
+        android:icon="@drawable/ic_lock"
+        android:title="@string/action_lock"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_change_master"
+        android:title="@string/action_change_master"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_demo"
+        android:title="@string/action_demo"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/action_about"
+        app:showAsAction="never" />
+</menu>
