@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Менеджер паролей</string>
+
+    <!-- Вход -->
+    <string name="login_create_hint">Придумайте мастер-пароль. Он шифрует все данные и нигде не хранится - восстановить его невозможно.</string>
+    <string name="login_unlock_hint">Введите мастер-пароль, чтобы открыть хранилище</string>
+    <string name="hint_master">Мастер-пароль</string>
+    <string name="hint_master_confirm">Повторите мастер-пароль</string>
+    <string name="action_create_vault">Создать хранилище</string>
+    <string name="action_unlock">Разблокировать</string>
+    <string name="action_forgot">Забыли мастер-пароль?</string>
+    <string name="reset_title">Удалить хранилище?</string>
+    <string name="reset_message">Без мастер-пароля данные расшифровать невозможно. Хранилище будет удалено вместе со всеми записями, и вы сможете создать новое.</string>
+    <string name="error_master_empty">Введите мастер-пароль</string>
+    <string name="error_master_short">Не менее %1$d символов</string>
+    <string name="error_master_mismatch">Пароли не совпадают</string>
+    <string name="error_wrong_master">Неверный мастер-пароль. Осталось попыток: %1$d</string>
+    <string name="error_lockout">Слишком много попыток. Подождите %1$d с</string>
+    <string name="error_vault_corrupted">Файл хранилища повреждён</string>
+    <string name="error_io">Ошибка: %1$s</string>
+    <string name="error_wrong_current">Текущий мастер-пароль неверен</string>
+
+    <!-- Список -->
+    <string name="hint_search">Поиск по названию, логину, сайту</string>
+    <string name="category_all">Все</string>
+    <string name="empty_vault">Хранилище пусто.\nНажмите «+», чтобы добавить первую запись.</string>
+    <string name="empty_search">Ничего не найдено</string>
+    <string name="no_login">без логина</string>
+    <string name="action_add">Добавить запись</string>
+    <string name="action_generator">Генератор паролей</string>
+    <string name="action_lock">Заблокировать</string>
+    <string name="action_change_master">Сменить мастер-пароль</string>
+    <string name="action_demo">Добавить демо-записи</string>
+    <string name="action_about">О программе</string>
+    <string name="about_text">Версия 1.0.0\n\nУчебная практика ПМ.01, группа 505s11-1\n\nПанов А. А. - руководитель проекта, аналитик\nЧерноштан Н. Б. - разработчик\nКиселев А. В. - тестировщик\n\nДанные шифруются AES-256-GCM, ключ получается из мастер-пароля (PBKDF2-HMAC-SHA256, 120 000 итераций).</string>
+
+    <!-- Карточка -->
+    <string name="field_title">Название</string>
+    <string name="field_login">Логин</string>
+    <string name="field_password">Пароль</string>
+    <string name="field_url">Сайт</string>
+    <string name="field_note">Заметка</string>
+    <string name="field_category">Категория</string>
+    <string name="action_copy">Копировать</string>
+    <string name="action_show">Показать пароль</string>
+    <string name="action_hide">Скрыть пароль</string>
+    <string name="action_open">Открыть сайт</string>
+    <string name="action_edit">Изменить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_save">Сохранить</string>
+    <string name="delete_title">Удалить запись?</string>
+    <string name="delete_message">Запись «%1$s» будет удалена без возможности восстановления.</string>
+    <string name="dates_format">Создано: %1$s\nИзменено: %2$s</string>
+    <string name="copied_with_clear">%1$s скопирован. Буфер обмена очистится через 30 с</string>
+    <string name="error_no_browser">Нет приложения для открытия ссылки</string>
+
+    <!-- Редактирование -->
+    <string name="title_new_entry">Новая запись</string>
+    <string name="title_edit_entry">Изменение записи</string>
+    <string name="action_generate">Сгенерировать</string>
+    <string name="action_generator_settings">Настроить…</string>
+    <string name="error_title_empty">Введите название</string>
+    <string name="error_password_empty">Введите или сгенерируйте пароль</string>
+    <string name="strength_label">Надёжность: %1$s</string>
+
+    <!-- Генератор -->
+    <string name="length_label">Длина: %1$d</string>
+    <string name="opt_upper">Заглавные буквы (A-Z)</string>
+    <string name="opt_lower">Строчные буквы (a-z)</string>
+    <string name="opt_digits">Цифры (0-9)</string>
+    <string name="opt_symbols">Спецсимволы (!@#$…)</string>
+    <string name="opt_ambiguous">Исключить похожие (I, l, 1, O, 0)</string>
+    <string name="action_regenerate">Ещё вариант</string>
+    <string name="action_use">Использовать</string>
+    <string name="error_no_groups">Нужен хотя бы один набор символов</string>
+
+    <!-- Смена мастер-пароля -->
+    <string name="change_master_title">Смена мастер-пароля</string>
+    <string name="hint_current_master">Текущий мастер-пароль</string>
+    <string name="hint_new_master">Новый мастер-пароль</string>
+    <string name="master_changed">Мастер-пароль изменён</string>
+    <plurals name="entries_count">
+        <item quantity="one">%d запись</item>
+        <item quantity="few">%d записи</item>
+        <item quantity="many">%d записей</item>
+        <item quantity="other">%d записи</item>
+    </plurals>
+</resources>
