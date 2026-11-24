@@ -169,6 +169,11 @@ public class LoginActivity extends AppCompatActivity {
     }
 
     private void onWrongPassword() {
+        // Сначала очищаем поле: TextWatcher сбрасывает ошибку, поэтому её выставляем после
+        // (исправление BUG-003)
+        if (masterInput.getText() != null) {
+            masterInput.getText().clear();
+        }
         int attempts = app.getFailedAttempts() + 1;
         app.setFailedAttempts(attempts);
         if (attempts >= MAX_ATTEMPTS) {
@@ -177,9 +182,6 @@ public class LoginActivity extends AppCompatActivity {
             checkLockout();
         } else {
             masterLayout.setError(getString(R.string.error_wrong_master, MAX_ATTEMPTS - attempts));
-        }
-        if (masterInput.getText() != null) {
-            masterInput.getText().clear();
         }
     }
 

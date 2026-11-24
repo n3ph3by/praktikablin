@@ -140,6 +140,7 @@
                         android:layout_marginHorizontal="16dp"
                         android:max="100"
                         app:trackCornerRadius="4dp"
+                        app:trackStopIndicatorSize="0dp"
                         app:trackThickness="4dp" />
 
                     <TextView
