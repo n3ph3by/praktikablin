@@ -9,6 +9,13 @@ java {
     targetCompatibility = JavaVersion.VERSION_17
 }
 
+// Unit-тесты лежат в общем каталоге tests/ репозитория (структура проекта практики)
+sourceSets {
+    test {
+        java.srcDirs = ['../../tests/unit/java']
+    }
+}
+
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
     options.release = 17
