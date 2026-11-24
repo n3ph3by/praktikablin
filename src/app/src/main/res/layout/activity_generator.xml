@@ -51,6 +51,7 @@
                         android:layout_marginTop="12dp"
                         android:max="100"
                         app:trackCornerRadius="4dp"
+                        app:trackStopIndicatorSize="0dp"
                         app:trackThickness="6dp" />
 
                     <TextView
@@ -101,6 +102,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:stepSize="1"
+                app:tickVisible="false"
                 android:value="16"
                 android:valueFrom="4"
                 android:valueTo="64" />
