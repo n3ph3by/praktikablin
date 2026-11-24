@@ -27,6 +27,7 @@ import java.util.List;
 import ru.pm01.passwordmanager.core.crypto.WrongMasterPasswordException;
 import ru.pm01.passwordmanager.core.model.Category;
 import ru.pm01.passwordmanager.core.model.PasswordEntry;
+import ru.pm01.passwordmanager.core.model.RussianPlural;
 import ru.pm01.passwordmanager.core.vault.PasswordVault;
 
 /**
@@ -105,7 +106,7 @@ public class MainActivity extends BaseVaultActivity implements EntryAdapter.List
         List<PasswordEntry> entries = vault().search(query, selectedCategory);
         adapter.submit(entries);
         int total = vault().size();
-        toolbar.setSubtitle(getResources().getQuantityString(R.plurals.entries_count, total, total));
+        toolbar.setSubtitle(RussianPlural.entries(total));
         boolean filtered = !query.trim().isEmpty() || selectedCategory != null;
         emptyText.setVisibility(entries.isEmpty() ? View.VISIBLE : View.GONE);
         emptyText.setText(filtered ? R.string.empty_search : R.string.empty_vault);

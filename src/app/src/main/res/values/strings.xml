@@ -81,10 +81,4 @@
     <string name="hint_current_master">Текущий мастер-пароль</string>
     <string name="hint_new_master">Новый мастер-пароль</string>
     <string name="master_changed">Мастер-пароль изменён</string>
-    <plurals name="entries_count">
-        <item quantity="one">%d запись</item>
-        <item quantity="few">%d записи</item>
-        <item quantity="many">%d записей</item>
-        <item quantity="other">%d записи</item>
-    </plurals>
 </resources>
