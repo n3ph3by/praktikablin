@@ -43,6 +43,7 @@ public class GeneratorActivity extends BaseVaultActivity {
         if (getSupportActionBar() != null) {
             getSupportActionBar().setDisplayHomeAsUpEnabled(true);
         }
+        setTitle(R.string.action_generator);
 
         passwordView = findViewById(R.id.generated_password);
         lengthLabel = findViewById(R.id.length_label);

@@ -58,7 +58,9 @@ public class EntryEditActivity extends BaseVaultActivity {
             getSupportActionBar().setDisplayHomeAsUpEnabled(true);
         }
         entryId = getIntent().getStringExtra(EXTRA_ID);
-        toolbar.setTitle(entryId == null ? R.string.title_new_entry : R.string.title_edit_entry);
+        // Заголовок задаём через Activity: после setSupportActionBar() прямой вызов
+        // toolbar.setTitle() перезаписывается названием приложения (исправление BUG-002)
+        setTitle(entryId == null ? R.string.title_new_entry : R.string.title_edit_entry);
 
         titleLayout = findViewById(R.id.title_layout);
         passwordLayout = findViewById(R.id.password_layout);
